@@ -40,11 +40,27 @@ Dengan aplikasi ini guru tidak perlu lagi menyusun rumus manual di spreadsheet: 
    bun install
    ```
 
-3. Salin file environment, lalu isi nilainya sesuai kebutuhan:
+3. Buat file environment dari contoh yang tersedia:
 
    ```bash
    cp .env.example .env.local
    ```
+
+   (Di Windows Command Prompt, gunakan `copy .env.example .env.local`.)
+
+   Lalu buka `.env.local` dan isi dua variabel berikut:
+
+   ```env
+   GEMINI_API_KEY="kunci_api_gemini_kamu"
+   APP_URL="http://localhost:3000"
+   ```
+
+   | Variabel | Fungsi | Cara mengisi |
+   | --- | --- | --- |
+   | `GEMINI_API_KEY` | Kunci untuk memanggil Gemini API | Buat di [Google AI Studio](https://aistudio.google.com/apikey), lalu tempel di antara tanda kutip |
+   | `APP_URL` | Alamat tempat aplikasi berjalan | Saat dijalankan lokal, isi dengan alamat yang tampil di terminal (misalnya `http://localhost:3000`) |
+
+   Saat dijalankan langsung di Google AI Studio, kedua nilai ini diisi otomatis, jadi langkah ini hanya perlu untuk menjalankan di komputer sendiri.
 
 4. Jalankan mode pengembangan:
 
@@ -106,7 +122,8 @@ penyesuaian-nilai/
 ## Catatan
 
 - Gunakan satu metode yang sama untuk seluruh siswa dalam satu kelas agar penilaian tetap adil.
-- Jangan commit file `.env.local` karena dapat berisi kunci rahasia.
+- Jangan commit file `.env.local` karena berisi kunci rahasia (`GEMINI_API_KEY`).
+- Pada aplikasi Vite, kunci API bisa ikut tertanam di sisi browser. Jangan membagikan hasil build yang memuat kunci pribadimu secara publik.
 
 ## Kontribusi
 
