@@ -1,0 +1,6 @@
+{
+  "name": "Penyesuaian Nilai",
+  "description": "Aplikasi web client-side untuk membantu guru menyesuaikan (mengkatrol) nilai siswa secara adil, transparan, dan terukur, serta mengekspor hasilnya ke Excel dengan mempertahankan format template asli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

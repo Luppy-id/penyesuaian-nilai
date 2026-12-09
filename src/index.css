@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  /* Custom calm slider & checkbox styling */
+  input[type="range"],
+  input[type="checkbox"] {
+    accent-color: #0f766e;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
